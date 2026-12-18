@@ -1,0 +1,10 @@
+Unofficial, AI-assisted NeoForge adaptation of Instant Fishing, under MIT.
+Original Copyright (c) 2025 NotchArrow. Full upstream MIT notice bundled.
+Exact original: https://modrinth.com/mod/instant-fishing/version/cECAb7Kh
+Exact named source: https://github.com/NotchArrow/Instant-Fishing/tree/60e42f0e72d6a544095ecc28f460325915a41dd3
+Scope: instantaneous vanilla reel at the first valid native water hook tick,
+only if the exact original vanilla rod is still in its original hand.
+Normal native loot, XP, catch/veto, durability, open-water gate, and cast
+operations remain in charge. Moving or changing a rod falls back to vanilla.
+The original unsafe main-hand clearing, random items/tables, custom XP and
+treasure probabilities, settings UI, art, and legacy config are not included.

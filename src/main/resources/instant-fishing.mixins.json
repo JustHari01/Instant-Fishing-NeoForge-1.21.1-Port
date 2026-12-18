@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.instantfishing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FishingRodCastMixin",
+    "FishingHookWaterMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

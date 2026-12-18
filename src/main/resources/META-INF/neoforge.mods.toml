@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="instantfishing"
+version="1.1.0-alpha.1"
+displayName="Instant Fishing (Unofficial NeoForge Port)"
+authors="NotchArrow (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/instant-fishing/version/cECAb7Kh"
+description="Experimental NeoForge port: reel at the first valid wet fishing tick with the original vanilla rod, using native drops and durability. Enabled by default; may be disabled in TOML."
+[[dependencies.instantfishing]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.instantfishing]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="instant-fishing.mixins.json"
